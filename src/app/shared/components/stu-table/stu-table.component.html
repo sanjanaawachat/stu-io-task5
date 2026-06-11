@@ -1,0 +1,33 @@
+<div class="container mt-4">
+  <div class="card mt-3">
+    <div class="card-body">
+      <table class="table table-bordered">
+        <thead>
+          <tr>
+            <th>Sr No</th>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Mobile</th>
+            <th>EDIT</th>
+            <th>REMOVE</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let stu of getinputtable; let i = index">
+            <td>{{ i + 1 }}</td>
+            <td>{{ stu.fullName }}</td>
+            <td>{{ stu.email }}</td>
+            <td>{{ stu.mobile }}</td>
+            <td><button
+            (click)="oneditstu(stu)"
+            class="btn btn-primary">EDIT</button></td>
+         <td><button
+         (click)="onremovebtn(stu.id)"
+             class="btn btn-danger">REMOVE</button></td>
+          </tr> 
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
